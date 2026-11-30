@@ -7,6 +7,8 @@ Then copy the configuration folders into your `~/.config` directory.
 
 Noctalia plugins: `Cat, Eye-Care Reminders, Notes, PrismLauncher Instances, World Clock`
 
+You can check my [cursor](https://github.com/ecoson16/Cursors) and [wallpaper](https://github.com/ecoson16/Wallpapers) collection as well
+
 **Important:** Back up your existing configurations before replacing them!
 
 These are my personal dotfiles, so you may need to make a few adjustments to suit your system.
