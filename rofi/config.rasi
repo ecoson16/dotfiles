@@ -1,0 +1,123 @@
+* {
+    g-spacing: 10px;
+    g-margin: 0;
+    b-color: #313244cc;
+    fg-color: #cdd6f4;
+    fgp-color: #a6adc8;
+    b-radius: 10px;
+    g-padding: 8px;
+    hl-color:#cba6f7;
+    highlight: bold italic underline #f5c2e7;
+    hlt-color: #1e1e2e;
+    alt-color: #313244cc;
+    wbg-color: #1e1e2e;
+    // wbg-color: #1e1e2ed0;
+    w-border: 2px solid;
+    w-border-color: #b4befe;
+    w-padding: 12px;
+}
+configuration {
+    font: "Maple Mono 14";
+    modi: "drun";
+    show-icons: true;
+    sort: true;
+    sorting-method:"fzf";
+    display-drun: " ";
+}
+
+listview {
+    columns: 1;
+    lines: 7;
+    fixed-height: true;
+    fixed-columns: true;
+    cycle: false;
+    scrollbar: false;
+    border: 0px solid;
+}
+
+window {
+    transparency: "real";
+    width: 750px;
+    height: 500px;
+    border-radius: @b-radius;
+    background-color: @wbg-color;
+    border: 4px solid;
+    border-color: @w-border-color;
+    padding: @w-padding;
+}
+
+prompt {
+    text-color: @fg-color;
+}
+
+inputbar {
+    children: ["prompt", "entry"];
+    spacing: @g-spacing;
+}
+
+entry {
+    placeholder: "Search...";
+    text-color: @fg-color;
+    placeholder-color: @fgp-color;
+}
+
+mainbox {
+    spacing: @g-spacing;
+    margin: @g-margin;
+    padding: @g-padding;
+    children: ["inputbar", "listview", "message"];
+}
+
+element {
+    spacing: @g-spacing;
+    margin: @g-margin;
+    padding: @g-padding;
+    border: 0px solid;
+    border-radius: @b-radius;
+    border-color: @b-color;
+    background-color: transparent;
+    text-color: @fg-color;
+}
+
+element normal.normal {
+	background-color: transparent;
+	text-color: @fg-color;
+}
+
+element alternate.normal {
+	//background-color: @alt-color;
+    background-color: transparent;
+	text-color: @fg-color;
+}
+
+element selected.active {
+	background-color: @hl-color;
+	text-color: @hlt-color;
+}
+
+element selected.normal {
+	background-color: @hl-color;
+	text-color: @hlt-color;
+}
+
+element-text, element-icon {
+    background-color: inherit;
+    text-color:       inherit;
+}
+
+element-text selected.normal {
+    highlight: bold italic underline #1e1e2e;
+    background-color: inherit;
+    text-color:       inherit;
+}
+
+
+message {
+    background-color: #181825;
+    border: 0px solid;
+}
+
+textbox {
+    highlight:  @highlight;
+    text-color: @fg-color;
+}

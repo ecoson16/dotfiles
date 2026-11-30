@@ -1,0 +1,148 @@
+{
+  "$schema": "https://github.com/fastfetch-cli/fastfetch/raw/dev/doc/json_schema.json",
+  "logo": {
+    "type": "auto",
+    "padding": {
+      "top": 1,
+      "right": 3,
+      "left": 1
+    },
+    "color": {
+      "1": "#f5c2e7",
+      "2": "#cba6f7"
+    }
+  },
+  "display": {
+    "separator": ":",
+    "color": {
+      "keys": "#f5c2e7",
+      "output": "#cdd6f4",
+      "separator": "#6c7086",
+      "title": "#cba6f7"
+    },
+    "key": {
+      "width": 19,
+      "type": "both"
+    },
+    "percent": {
+      "type": 1,
+      "color": {
+        "green": "#a6e3a1",
+        "yellow": "#f9e2af",
+        "red": "#f38ba8"
+      }
+    },
+    "size": {
+      "binaryPrefix": "iec",
+      "ndigits": 1
+    },
+    "temp": {
+      "unit": "C",
+      "ndigits": 0
+    }
+  },
+  "modules": [
+    {
+      "type": "os",
+      "key": "OS"
+    },
+    {
+      "type": "host",
+      "key": "Host"
+    },
+    {
+      "type": "kernel",
+      "key": "Kernel"
+    },
+    {
+      "type": "uptime",
+      "key": "Uptime"
+    },
+    {
+      "type": "packages",
+      "key": "Packages"
+    },
+    {
+      "type": "shell",
+      "key": "Shell"
+    },
+    {
+      "type": "monitor",
+      "key": "Monitor"
+    },
+    {
+      "type": "lm",
+      "key": "Login Manager"
+    },
+    {
+      "type": "de",
+      "key": "DE"
+    },
+    {
+      "type": "wm",
+      "key": "Window Manager"
+    },
+    {
+      "type": "cpu",
+      "key": "CPU",
+      "showPeCoreCount": true,
+      "temp": true
+    },
+    {
+      "type": "gpu",
+      "key": "GPU",
+      "driverSpecific": true,
+      "temp": true
+    },
+    {
+      "type": "memory",
+      "key": "Memory",
+      "percent": {
+        "type": 1
+      }
+    },
+    {
+      "type": "swap",
+      "key": "Swap",
+      "separate": true,
+      "percent": {
+        "type": 1
+      }
+    },
+    {
+      "type": "disk",
+      "key": "Disk",
+      "percent": {
+        "type": 1
+      }
+    },
+    {
+      "type": "dns",
+      "key": "DNS"
+    },
+    {
+      "type": "tpm",
+      "key": "TPM"
+    },
+    {
+      "type": "physicaldisk",
+      "key": "Physical Disk",
+      "hideVirtual": true,
+      "hideUnused": true
+    },
+    {
+      "type": "battery",
+      "key": "Battery",
+      "format": "{capacity} ({status})"
+    },
+    {
+      "type": "bios",
+      "key": "BIOS",
+      "format": "{vendor} {version} ({date})"
+    },
+    {
+      "type": "initsystem",
+      "key": "Init System"
+    }
+  ]
+}
