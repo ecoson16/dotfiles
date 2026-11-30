@@ -5,6 +5,8 @@ sudo pacman -S mangowm fastfetch fish kitty noctalia rofi rofimofi xdg-desktop-p
 
 Then copy the configuration folders into your `~/.config` directory.
 
+Noctalia plugins: `Cat, Eye-Care Reminders, Notes, PrismLauncher Instances, World Clock`
+
 **Important:** Back up your existing configurations before replacing them!
 
 These are my personal dotfiles, so you may need to make a few adjustments to suit your system.
